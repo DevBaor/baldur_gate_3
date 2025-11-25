@@ -2321,7 +2321,7 @@ def main():
         style.theme_use('vista')
     
     # Thiết lập tiêu đề cửa sổ và kích thước mặc định
-    root.title("Công cụ xử lý XML - Baldur's Gate 3 Việt Hóa by Linhvng5420")
+    root.title("Công cụ xử lý XML - Baldur's Gate 3 Việt Hóa by Em Bảo")
     root.geometry("1000x850")
     
     # Hiển thị thông báo hướng dẫn
