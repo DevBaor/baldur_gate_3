@@ -84,7 +84,7 @@ Cấu trúc Text trong BG3:
 	<content contentuid="h000347eag76d8g47b6g9fe3g4f2162783f9d" version="1">That did the trick.</content>
 ```
    - Bản Việt Hóa mặc định là `version="50"`
-   - Bản Việt Hóa của NGVLinhFB mặc định là `version="60"`
+   - Bản Việt Hóa của DB mặc định là `version="60"`
    - Bạn tự chọn Version cho mình để sau này chia sẻ cho Cộng Đồng không bị ghi đè.
 
 Bạn có thể sử dụng một trong các phương pháp sau:
